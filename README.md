@@ -56,36 +56,36 @@ The global NoSQL market is estimated at **$17.7B–$19.4B in 2026** (growing at 
 
 ## 🛠️ Open-Source GitHub Projects
 
-*(Sorted by GitHub stars descending)*
+*(Sorted by GitHub_Stars descending)*
 
-- **[PocketBase](https://github.com/pocketbase/pocketbase)** [![GitHub stars](https://img.shields.io/github/stars/pocketbase/pocketbase?style=social&color=white)](https://github.com/pocketbase/pocketbase/stargazers)  
+- **[PocketBase](https://github.com/pocketbase/pocketbase)** [![GitHub_Stars](https://img.shields.io/github/stars/pocketbase/pocketbase?style=social&color=white)](https://github.com/pocketbase/pocketbase/stargazers)  
   **Open-source (MIT) Go backend** in a single file with an embedded SQLite-backed document/collection store, real-time subscriptions, built-in auth, and admin dashboard. **Best for**: lightweight, self-hosted apps needing a single-binary backend with a document-like collection API.
 
-- **[SurrealDB](https://github.com/surrealdb/surrealdb)** [![GitHub stars](https://img.shields.io/github/stars/surrealdb/surrealdb?style=social&color=white)](https://github.com/surrealdb/surrealdb/stargazers)  
+- **[SurrealDB](https://github.com/surrealdb/surrealdb)** [![GitHub_Stars](https://img.shields.io/github/stars/surrealdb/surrealdb?style=social&color=white)](https://github.com/surrealdb/surrealdb/stargazers)  
   **Multi-model, cloud-native database** (BSL 1.1) written in Rust—combining document, graph, relational, and vector capabilities with SurrealQL and real-time live queries. **Best for**: modern apps wanting document flexibility alongside graph relations and SQL-like querying.
 
-- **[MongoDB Community Server](https://github.com/mongodb/mongo)** [![GitHub stars](https://img.shields.io/github/stars/mongodb/mongo?style=social&color=white)](https://github.com/mongodb/mongo/stargazers)  
+- **[MongoDB Community Server](https://github.com/mongodb/mongo)** [![GitHub_Stars](https://img.shields.io/github/stars/mongodb/mongo?style=social&color=white)](https://github.com/mongodb/mongo/stargazers)  
   **Most widely deployed document database**—flexible JSON-like documents, secondary indexes, aggregation pipelines, multi-document ACID transactions, and change streams. **Licensing**: **Server Side Public License (SSPL)**—not OSI-approved; copyleft applies when offering MongoDB as a service to third parties. **Best for**: teams wanting the most mature document database—accepting SSPL licensing and self-managed operations.
 
-- **[RethinkDB](https://github.com/rethinkdb/rethinkdb)** [![GitHub stars](https://img.shields.io/github/stars/rethinkdb/rethinkdb?style=social&color=white)](https://github.com/rethinkdb/rethinkdb/stargazers)  
+- **[RethinkDB](https://github.com/rethinkdb/rethinkdb)** [![GitHub_Stars](https://img.shields.io/github/stars/rethinkdb/rethinkdb?style=social&color=white)](https://github.com/rethinkdb/rethinkdb/stargazers)  
   **Open-source (Apache 2.0) document database** with **changefeeds**—persistent connections delivering change events as they happen. **Status**: functionally stable, not actively evolving (community maintains bug fixes only). **Best for**: teams maintaining existing RethinkDB deployments; **not recommended for new projects**.
 
-- **[RxDB](https://github.com/pubkey/rxdb)** [![GitHub stars](https://img.shields.io/github/stars/pubkey/rxdb?style=social&color=white)](https://github.com/pubkey/rxdb/stargazers)  
+- **[RxDB](https://github.com/pubkey/rxdb)** [![GitHub_Stars](https://img.shields.io/github/stars/pubkey/rxdb?style=social&color=white)](https://github.com/pubkey/rxdb/stargazers)  
   **Reactive, offline-first JavaScript database** (Apache 2.0) with MongoDB-style query syntax, real-time replication, and multi-tab/local-first sync. **Best for**: local-first web, mobile, and Electron apps needing reactive queries.
 
-- **[PouchDB](https://github.com/pouchdb/pouchdb)** [![GitHub stars](https://img.shields.io/github/stars/pouchdb/pouchdb?style=social&color=white)](https://github.com/pouchdb/pouchdb/stargazers)  
+- **[PouchDB](https://github.com/pouchdb/pouchdb)** [![GitHub_Stars](https://img.shields.io/github/stars/pouchdb/pouchdb?style=social&color=white)](https://github.com/pouchdb/pouchdb/stargazers)  
   **Open-source (Apache 2.0) JavaScript document database** inspired by Apache CouchDB, designed to run in browsers and Node.js with seamless bidirectional sync to CouchDB. **Best for**: offline-first web applications syncing with CouchDB-compatible backends.
 
-- **[FerretDB](https://github.com/FerretDB/FerretDB)** [![GitHub stars](https://img.shields.io/github/stars/FerretDB/FerretDB?style=social&color=white)](https://github.com/FerretDB/FerretDB/stargazers)  
+- **[FerretDB](https://github.com/FerretDB/FerretDB)** [![GitHub_Stars](https://img.shields.io/github/stars/FerretDB/FerretDB?style=social&color=white)](https://github.com/FerretDB/FerretDB/stargazers)  
   **Truly open-source (Apache 2.0) MongoDB alternative**—translates MongoDB wire protocol queries into PostgreSQL/DocumentDB. **Best for**: teams wanting MongoDB compatibility under an OSI-approved license backed by PostgreSQL.
 
-- **[Apache CouchDB](https://github.com/apache/couchdb)** [![GitHub stars](https://img.shields.io/github/stars/apache/couchdb?style=social&color=white)](https://github.com/apache/couchdb/stargazers)  
+- **[Apache CouchDB](https://github.com/apache/couchdb)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/couchdb?style=social&color=white)](https://github.com/apache/couchdb/stargazers)  
   **Open-source (Apache 2.0) document database** with a **RESTful HTTP API**, crash-only append-only storage, MVCC, and built-in resumable replication. **Best for**: teams wanting a lightweight, HTTP-native document database with robust replication.
 
-- **[LokiJS](https://github.com/techfort/LokiJS)** [![GitHub stars](https://img.shields.io/github/stars/techfort/LokiJS?style=social&color=white)](https://github.com/techfort/LokiJS/stargazers)  
+- **[LokiJS](https://github.com/techfort/LokiJS)** [![GitHub_Stars](https://img.shields.io/github/stars/techfort/LokiJS?style=social&color=white)](https://github.com/techfort/LokiJS/stargazers)  
   **Fast JavaScript in-memory document database** (MIT) for browsers, Node.js, and mobile apps (~1.1M ops/s unique index, dynamic views, persistence adapters). **Best for**: client-side in-memory storage and lightweight embedded document queries.
 
-- **[Couchbase Server](https://github.com/couchbase/couchbase)** [![GitHub stars](https://img.shields.io/github/stars/couchbase/couchbase?style=social&color=white)](https://github.com/couchbase/couchbase/stargazers)  
+- **[Couchbase Server](https://github.com/couchbase/couchbase)** [![GitHub_Stars](https://img.shields.io/github/stars/couchbase/couchbase?style=social&color=white)](https://github.com/couchbase/couchbase/stargazers)  
   **Source-available document database** with JSON, key-value, SQL++, full-text search, vector search, events, and integrated cache in one data copy. **Best for**: teams wanting a multi-model document database with SQL and vector search—with a path to managed Capella when ready.
 
 ---
